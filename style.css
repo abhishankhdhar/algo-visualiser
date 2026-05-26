@@ -1,0 +1,506 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* =========================
+   ROOT
+========================= */
+
+:root{
+
+    --bg:#081028;
+
+    --panel:#1e293b;
+
+    --text:#e2e8f0;
+
+    --accent:#38bdf8;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    font-family:Arial,sans-serif;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+
+    text-align:center;
+
+    padding:10px;
+}
+
+header h1{
+
+    font-size:60px;
+
+    color:var(--accent);
+}
+
+
+/* =========================
+   CONTROLS
+========================= */
+
+.controls{
+
+    width:98%;
+
+    margin:auto;
+
+    padding:15px;
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:14px;
+
+    background:var(--panel);
+
+    border-radius:14px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:0.2s;
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+}
+
+button:disabled{
+
+    opacity:0.5;
+
+    cursor:not-allowed;
+}
+
+
+/* =========================
+   MAIN BUTTONS
+========================= */
+
+.action-btn{
+
+    padding:11px 18px;
+
+    background:#0f766e;
+
+    color:white;
+}
+
+.pause-btn{
+
+    padding:11px 18px;
+
+    background:#7c3aed;
+
+    color:white;
+}
+
+.resume-btn{
+
+    padding:11px 18px;
+
+    background:#16a34a;
+
+    color:white;
+}
+
+.terminate-btn{
+
+    padding:11px 18px;
+
+    background:#dc2626;
+
+    color:white;
+}
+
+
+/* =========================
+   SLIDERS
+========================= */
+
+.slider-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:5px;
+}
+
+input[type="range"]{
+
+    width:130px;
+}
+
+
+/* =========================
+   CUSTOM INPUT
+========================= */
+
+#custom-array{
+
+    padding:11px;
+
+    border:none;
+
+    border-radius:10px;
+
+    outline:none;
+
+    width:260px;
+
+    background:#09132f;
+
+    color:white;
+
+    border:1px solid #334155;
+}
+
+
+/* =========================
+   LAYOUT
+========================= */
+
+.main-layout{
+
+    flex:1;
+
+    width:98%;
+
+    margin:10px auto;
+
+    display:flex;
+
+    gap:10px;
+
+    min-height:0;
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+
+    width:330px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+
+    background:var(--panel);
+
+    border-radius:14px;
+
+    padding:18px;
+}
+
+.card h2{
+
+    color:var(--accent);
+
+    margin-bottom:12px;
+
+    font-size:20px;
+}
+
+.card p{
+
+    line-height:1.8;
+
+    font-size:16px;
+}
+
+
+/* =========================
+   GRAPH PANEL
+========================= */
+
+.graph-panel{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    min-width:0;
+}
+
+
+/* =========================
+   SORT HEADER
+========================= */
+
+.sort-header{
+
+    background:var(--panel);
+
+    border-radius:14px;
+
+    padding:15px;
+}
+
+.sort-header h2{
+
+    color:var(--accent);
+
+    margin-bottom:12px;
+
+    font-size:24px;
+}
+
+
+/* =========================
+   SORT BUTTONS
+========================= */
+
+.sort-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+}
+
+.sort-btn{
+
+    padding:11px 18px;
+
+    color:black;
+
+    font-size:15px;
+}
+
+.bubble-btn{
+    background:#67e8f9;
+}
+
+.selection-btn{
+    background:#fde047;
+}
+
+.insertion-btn{
+    background:#c4b5fd;
+}
+
+.merge-btn{
+    background:#86efac;
+}
+
+.quick-btn{
+    background:#fca5a5;
+}
+
+
+/* =========================
+   ARRAY CONTAINER
+========================= */
+
+#array-container{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:center;
+
+    gap:2px;
+
+    padding:12px;
+
+    background:var(--panel);
+
+    border-radius:14px;
+
+    overflow:hidden;
+}
+
+
+/* =========================
+   BAR WRAPPER
+========================= */
+
+.bar-wrapper{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-end;
+
+    height:100%;
+}
+
+
+/* =========================
+   BAR LABEL
+========================= */
+
+.bar-label{
+
+    color:white;
+
+    font-size:11px;
+
+    margin-bottom:4px;
+
+    user-select:none;
+}
+
+
+/* =========================
+   BARS
+========================= */
+
+.bar{
+
+    background:#38bdf8;
+
+    border-radius:4px 4px 0 0;
+
+    transition:
+        height 0.15s ease,
+        background 0.15s ease;
+
+    min-height:5px;
+}
+
+
+/* =========================
+   SORTED GLOW
+========================= */
+
+.sorted{
+
+    animation:
+        glow 1s infinite alternate;
+}
+
+
+/* =========================
+   GLOW
+========================= */
+
+@keyframes glow{
+
+    from{
+
+        box-shadow:
+            0 0 5px lime;
+    }
+
+    to{
+
+        box-shadow:
+            0 0 20px lime,
+            0 0 40px lime;
+    }
+}
+
+
+/* =========================
+   POPUP
+========================= */
+
+#victory-popup{
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:
+        translate(-50%, -50%);
+
+    background:#16a34a;
+
+    color:white;
+
+    padding:25px 40px;
+
+    border-radius:16px;
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    z-index:9999;
+
+    box-shadow:
+        0 0 40px rgba(0,0,0,0.4);
+
+    display:none;
+}

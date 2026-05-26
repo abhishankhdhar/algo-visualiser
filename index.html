@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Algorithm Visualizer</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <h1>
+            ALGORITHM VISUALIZER
+        </h1>
+
+    </header>
+
+
+    <!-- CONTROLS -->
+
+    <section class="controls">
+
+        <button id="generate"
+                class="action-btn">
+
+            New Array
+
+        </button>
+
+
+        <div class="slider-box">
+
+            <label>
+                Array Size
+            </label>
+
+            <input type="range"
+                   id="size"
+                   min="10"
+                   max="80"
+                   value="30">
+
+        </div>
+
+
+        <div class="slider-box">
+
+            <label>
+                Speed
+            </label>
+
+            <input type="range"
+                   id="speed"
+                   min="1"
+                   max="200"
+                   value="50">
+
+        </div>
+
+
+        <!-- CUSTOM ARRAY -->
+
+        <input type="text"
+               id="custom-array"
+               placeholder="Example: 5,2,9,1,7">
+
+
+        <button id="use-custom"
+                class="action-btn">
+
+            Use Custom Array
+
+        </button>
+
+
+        <!-- CONTROL BUTTONS -->
+
+        <button id="pause"
+                class="control-btn pause-btn">
+
+            Pause
+
+        </button>
+
+
+        <button id="resume"
+                class="control-btn resume-btn">
+
+            Resume
+
+        </button>
+
+
+        <button id="terminate"
+                class="control-btn terminate-btn">
+
+            Stop
+
+        </button>
+
+    </section>
+
+
+    <!-- MAIN LAYOUT -->
+
+    <section class="main-layout">
+
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+
+            <!-- STATUS -->
+
+            <div class="card">
+
+                <h2>
+                    STATUS
+                </h2>
+
+                <p id="status-message">
+                    Ready 🚀
+                </p>
+
+            </div>
+
+
+            <!-- INFO -->
+
+            <div class="card">
+
+                <h2>
+                    ALGORITHM INFO
+                </h2>
+
+                <p id="algo-name">
+                    Current Algorithm:
+                </p>
+
+                <p id="time-complexity">
+                    Time Complexity:
+                </p>
+
+                <p id="space-complexity">
+                    Space Complexity:
+                </p>
+
+                <p id="stability">
+                    Stable:
+                </p>
+
+            </div>
+
+
+            <!-- STATS -->
+
+            <div class="card">
+
+                <h2>
+                    LIVE STATS
+                </h2>
+
+                <p id="comparisons">
+                    Comparisons: 0
+                </p>
+
+                <p id="swaps">
+                    Swaps: 0
+                </p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- GRAPH -->
+
+        <section class="graph-panel">
+
+
+            <!-- SORT BUTTONS -->
+
+            <div class="sort-header">
+
+                <h2>
+                    Sorting Algorithms
+                </h2>
+
+
+                <div class="sort-buttons">
+
+                    <button id="bubble"
+                            class="sort-btn bubble-btn">
+
+                        Bubble Sort
+
+                    </button>
+
+
+                    <button id="selection"
+                            class="sort-btn selection-btn">
+
+                        Selection Sort
+
+                    </button>
+
+
+                    <button id="insertion"
+                            class="sort-btn insertion-btn">
+
+                        Insertion Sort
+
+                    </button>
+
+
+                    <button id="merge"
+                            class="sort-btn merge-btn">
+
+                        Merge Sort
+
+                    </button>
+
+
+                    <button id="quick"
+                            class="sort-btn quick-btn">
+
+                        Quick Sort
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- ARRAY -->
+
+            <div id="array-container"></div>
+
+        </section>
+
+    </section>
+
+
+    <!-- VICTORY POPUP -->
+
+    <div id="victory-popup">
+
+        🎉 SORTING COMPLETED!
+
+    </div>
+
+
+    <!-- SOUND -->
+
+    <audio id="success-sound">
+
+        <source
+            src="https://assets.mixkit.co/active_storage/sfx/2013/2013-preview.mp3"
+            type="audio/mpeg">
+
+    </audio>
+
+
+    <!-- SCRIPTS -->
+
+    <script src="utils/sleep.js"></script>
+
+    <script src="utils/swap.js"></script>
+
+    <script src="utils/barUtils.js"></script>
+
+    <script src="algorithms/bubble.js"></script>
+
+    <script src="algorithms/selection.js"></script>
+
+    <script src="algorithms/insertion.js"></script>
+
+    <script src="algorithms/merge.js"></script>
+
+    <script src="algorithms/quick.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
